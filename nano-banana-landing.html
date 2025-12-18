@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nano Banana AI免费使用 - Google最强图像生成模型 | 精准文字渲染+照片级真实感</title>
+    <meta name="description" content="🚀 免费体验Google Nano Banana AI！业界最强文字渲染能力，照片级真实感，像聊天一样编辑图片。告别AI乱码时代，一键生成专业海报Logo。零门槛创作，立即开始Nano Banana之旅！">
+    <meta name="keywords" content="Nano Banana, AI图像生成, Google Gemini, Nano Banana技术, 图像编辑, 3D玩具风格, 文字渲染, 免费AI工具, Nano Banana模型">
+    <meta name="author" content="Google LLC">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nano Banana AI免费使用 - Google最强图像生成模型">
+    <meta property="og:description" content="🚀 免费体验Google Nano Banana！业界最强文字渲染，照片级真实感，像聊天一样编辑图片。告别AI乱码，一键生成专业海报Logo。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nano-banana.example.com">
+    <meta property="og:image" content="https://nano-banana.example.com/og-image.jpg">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nano Banana AI免费使用 - Google最强图像生成模型">
+    <meta name="twitter:description" content="🚀 免费体验Google Nano Banana！业界最强文字渲染，照片级真实感，像聊天一样编辑图片">
+    <meta name="twitter:image" content="https://nano-banana.example.com/twitter-image.jpg">
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Nano Banana",
+        "description": "Google开发的先进AI图像生成与编辑模型",
+        "applicationCategory": "GraphicsApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "provider": {
+            "@type": "Organization",
+            "name": "Google LLC"
+        }
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary-black: #0a0a0a;
+            --secondary-black: #1a1a1a;
+            --accent-yellow: #FFD700;
+            --accent-yellow-dark: #FFC700;
+            --accent-yellow-light: #FFED4E;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --text-muted: #808080;
+            --border-color: #333333;
+            --gradient-bg: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);
+            --shadow-yellow: 0 0 20px rgba(255, 215, 0, 0.3);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--primary-black);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-yellow);
+            text-decoration: none;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-yellow);
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-bg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+            animation: rotate 30s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 1;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--accent-yellow) 0%, var(--accent-yellow-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+            line-height: 1.1;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--accent-yellow);
+            color: var(--primary-black);
+            box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 30px rgba(255, 215, 0, 0.4);
+            background: var(--accent-yellow-dark);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--accent-yellow);
+            border: 2px solid var(--accent-yellow);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent-yellow);
+            color: var(--primary-black);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-yellow);
+        }
+
+        /* Content Sections */
+        section {
+            padding: 5rem 0;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--accent-yellow);
+            font-weight: 700;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: var(--accent-yellow);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        h4 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--accent-yellow);
+            font-weight: 600;
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        /* Feature Cards */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: var(--secondary-black);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--accent-yellow);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-yellow);
+            box-shadow: var(--shadow-yellow);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Tables */
+        .comparison-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 2rem 0;
+            background: var(--secondary-black);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .comparison-table th {
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--accent-yellow);
+            font-weight: 600;
+        }
+
+        .comparison-table tr:hover {
+            background: rgba(255, 215, 0, 0.05);
+        }
+
+        .stars {
+            color: var(--accent-yellow);
+            letter-spacing: 3px;
+        }
+
+        /* User Reviews */
+        .review-card {
+            background: var(--secondary-black);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent-yellow);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateX(5px);
+            box-shadow: -5px 0 20px rgba(255, 215, 0, 0.2);
+        }
+
+        .review-card h4 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* FAQ */
+        .faq-item {
+            background: var(--secondary-black);
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 215, 0, 0.05);
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            max-height: 500px;
+        }
+
+        .faq-item.active .faq-question {
+            color: var(--accent-yellow);
+        }
+
+        /* CTA Section */
+        .cta {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 215, 0, 0.05) 100%);
+            text-align: center;
+            padding: 5rem 0;
+            border-top: 1px solid var(--accent-yellow);
+            border-bottom: 1px solid var(--accent-yellow);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-black);
+            padding: 3rem 0 2rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--accent-yellow);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-block;
+            padding: 0.25rem 0;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-yellow);
+            transform: translateX(5px);
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--accent-yellow);
+            color: var(--primary-black);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            font-size: 1.5rem;
+            box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 30px rgba(255, 215, 0, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+
+            .comparison-table {
+                font-size: 0.9rem;
+            }
+
+            .comparison-table th,
+            .comparison-table td {
+                padding: 0.8rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .animate-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--primary-black);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-yellow);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-yellow-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">🍌 Nano Banana</a>
+            <ul class="nav-links">
+                <li><a href="#features">功能展示</a></li>
+                <li><a href="#advantages">优势对比</a></li>
+                <li><a href="#scenarios">应用场景</a></li>
+                <li><a href="#reviews">用户评价</a></li>
+                <li><a href="#guide">使用指南</a></li>
+                <li><a href="#faq">常见问题</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Nano Banana - 从神秘代号到全球爆火的AI图像革命</h1>
+            <p class="hero-subtitle">懂文字 · 会修改 · 超写实 - Google Nano Banana模型，让创意零门槛实现</p>
+            <div class="hero-buttons">
+                <a href="#cta" class="btn btn-primary">立即免费体验</a>
+                <a href="#features" class="btn btn-secondary">查看案例作品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flux Demo -->
+    <section style="padding: 4rem 0; background: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem; color: var(--accent-yellow); font-size: 2.5rem;">🎨 AI图像生成演示体验</h2>
+            <div style="text-align: center;">
+                <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">亲自体验AI图像生成技术的强大功能，感受文字渲染和照片级真实感的魅力</p>
+                <div style="max-width: 900px; margin: 0 auto; background: rgba(255, 215, 0, 0.1); padding: 2rem; border-radius: 20px; border: 1px solid var(--accent-yellow);">
+                    <iframe
+                        src="https://black-forest-labs-flux-1-dev.hf.space"
+                        frameborder="0"
+                        width="100%"
+                        height="450"
+                        style="border-radius: 10px;"
+                    ></iframe>
+                    <p style="margin-top: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                        💡 提示：在演示中输入提示词，体验AI图像生成的神奇效果。Nano Banana的文字渲染能力将让您惊喜！
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Introduction -->
+    <section id="introduction">
+        <div class="container">
+            <h2>Nano Banana深度解析 - 揭秘革命性AI图像技术</h2>
+            <div class="animate-fade-in">
+                <h3>什么是 Nano Banana？</h3>
+                <p>Nano Banana 是 Google 开发的一款先进 AI 图像生成与编辑模型的代号（Codename），现已正式归入 Gemini 系列产品线（通常对应 Gemini 2.5 Flash Image 或其后续版本）。</p>
+
+                <p>2025年8月左右，一个名为"Nano Banana"的模型突然出现在大模型竞技场（LMArena）上，其图像生成和编辑能力超越了当时许多主流模型（如 Midjourney 或 Flux 的某些版本），在盲测中表现极为出色，引发了全球 AI 社区的广泛猜测和讨论。</p>
+
+                <p>它之所以出名，是因为在正式发布前，Google 使用"Nano Banana"这个匿名代号在 AI 评测平台上进行盲测，结果表现极为出色，击败了所有强劲对手。用户发现它特别擅长将真人照片转换成<strong>"3D 玩具公仔"</strong>（3D doll/toy style）风格，这种风格迅速在 Instagram 和 X（Twitter）上爆火，导致"Nano Banana"这个名字成为了该功能的代名词。</p>
+            </div>
+
+            <div class="features-grid animate-fade-in">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h4>惊人的文字渲染能力</h4>
+                    <p>这是它最显著的优势之一。以前的 AI（如 Midjourney v5 或早期的 DALL-E）在处理图片中的文字时经常出错，会生成乱码或拼写错误的单词。而 Nano Banana 能精准地生成指定的文本。比如你要求它生成一张"霓虹灯牌写着 'Coffee Time' 的咖啡馆图片"，它能准确无误地拼写出单词，甚至能处理复杂的 Logo 设计和海报排版。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📸</div>
+                    <h4>极高的"照片级"真实感</h4>
+                    <p>Nano Banana 生成的照片极具质感，尤其是在处理皮肤纹理、毛发细节、自然光影方面，减少了以往 AI 图片常见的"塑料感"或"油腻感"。相比其他模型倾向于过度堆砌细节，Nano Banana 生成的图像往往构图更干净、更符合摄影美学，看起来更像是一张由专业摄影师拍摄的照片。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h4>强大的语义理解</h4>
+                    <p>依托于 Gemini 强大的语言模型底座，Nano Banana 对长难句的理解能力极强。如果你说"左边有一只红色的猫，右边有一只蓝色的狗，中间放着一个黄色的球"，它能非常准确地安排这些物体的位置和颜色，不会混淆属性。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">✏️</div>
+                    <h4>革命性的交互式编辑</h4>
+                    <p>这是它整合进 Gemini 后带来的最大工作流优势。你可以像对话一样修改图片。例如："保留背景不动，把人物手中的杯子换成手机"。它能精准识别并修改局部，保持其余部分的一致性。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h4>极速生成与效率</h4>
+                    <p>顾名思义，"Nano" 暗示着高效。这个模型在保持高质量的同时，生成速度非常快（通常在几秒钟内），相比一些需要几十秒甚至更久的高算力模型，用户体验更流畅。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="container">
+            <h2>Nano Banana核心功能 - 革命性AI图像能力展示</h2>
+
+            <div class="animate-fade-in">
+                <h3>1. 文字生成功能</h3>
+                <h4>高保真文本生成 - 告别AI生成文字的乱码时代</h4>
+                <p>相比早期AI，Nano Banana在图片中生成准确文字（如海报、Logo）的能力大幅提升。这是它最显著的优势之一。以前的AI（如Midjourney v5或早期的DALL-E）在处理图片中的文字时经常出错，会生成乱码或拼写错误的单词。</p>
+
+                <p><strong>实际表现：</strong>要求生成一张"霓虹灯牌写着 'Coffee Time' 的咖啡馆图片"，它能准确无误地拼写出单词，甚至能处理复杂的Logo设计和海报排版。</p>
+
+                <p><strong>应用场景：</strong></p>
+                <ul>
+                    <li>节日/促销海报：如咖啡店的"Buy 1 Get 1 Free"促销图</li>
+                    <li>表情包（Meme）制作：配上"Monday Mood"等文字</li>
+                    <li>Logo草图设计：品牌初期的概念探索</li>
+                    <li>T恤图案设计：个性化的服装图案</li>
+                </ul>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>2. 图像编辑功能</h3>
+                <h4>精准的图像编辑 - 像聊天一样修改图片</h4>
+                <p>用户可以用自然语言直接修改图片，而不需要Photoshop技巧。只需上传照片，告诉Nano Banana想要如何修改，它就能像专业设计师一样精准处理。</p>
+
+                <p><strong>核心编辑能力：</strong></p>
+                <ul>
+                    <li><strong>局部修改</strong>："把背景换成巴黎铁塔"、"给这只猫戴上墨镜"</li>
+                    <li><strong>多图融合</strong>：上传多张照片，让AI将它们自然地合成一个新场景</li>
+                    <li><strong>一致性保持</strong>：在多次修改中能较好地保持人物或物体的原始特征</li>
+                    <li><strong>精准指令遵循</strong>："把桌上的红苹果换成绿色的，其他别动"——它真的只改苹果，不改桌子</li>
+                </ul>
+
+                <p><strong>编辑示例：</strong></p>
+                <ul>
+                    <li>"把背景换成海滩"</li>
+                    <li>"给猫加上一顶小帽子"</li>
+                    <li>"把这张图片变成夜晚的场景"</li>
+                    <li>"让灯光更暖一点"</li>
+                </ul>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>3. 3D玩具风格（爆火功能）</h3>
+                <h4>让Nano Banana病毒式传播的招牌功能</h4>
+                <p>将真人照片转换成3D玩具公仔（3D doll/toy style）风格，这个功能在Instagram和X（Twitter）上爆火，导致"Nano Banana"这个名字成为了该功能的代名词。</p>
+
+                <p><strong>特色描述：</strong></p>
+                <p>"A cute 3D rendered vinyl toy figure of a boy with glasses and a blue hoodie, studio lighting, solid background."</p>
+
+                <p><strong>为什么如此受欢迎？</strong></p>
+                <ul>
+                    <li>独特的塑料质感，色彩鲜艳</li>
+                    <li>社交媒体高互动率</li>
+                    <li>易于传播和分享</li>
+                    <li>创造出既可爱又有艺术感的形象</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="advantages">
+        <div class="container">
+            <h2>Nano Banana优势对比 - 为什么选择Nano Banana AI模型</h2>
+
+            <div class="animate-fade-in">
+                <h3>功能对比评测表</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>需求场景</th>
+                            <th>推荐程度</th>
+                            <th>原因说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>需要海报/Logo/文字素材</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td>目前市面上文字生成最准确的模型之一</td>
+                        </tr>
+                        <tr>
+                            <td>写实摄影/人像生成</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td>皮肤和光影极其自然，摆脱了"AI脸"</td>
+                        </tr>
+                        <tr>
+                            <td>精准控制画面元素</td>
+                            <td class="stars">⭐⭐⭐⭐</td>
+                            <td>能够准确理解"什么东西在哪里"的复杂指令</td>
+                        </tr>
+                        <tr>
+                            <td>极度艺术化/抽象风格</td>
+                            <td class="stars">⭐⭐⭐</td>
+                            <td>虽然也能做，但Midjourney在纯艺术风格化上可能仍有独特的"味道"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>与主要竞品对比</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>功能特性</th>
+                            <th>Nano Banana</th>
+                            <th>Midjourney</th>
+                            <th>DALL-E</th>
+                            <th>Stable Diffusion</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>文字生成准确度</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>照片级真实感</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>图像编辑能力</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>使用难易程度</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>生成速度</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                            <td class="stars">⭐⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td>免费使用程度</td>
+                            <td class="stars">⭐⭐⭐⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐</td>
+                            <td class="stars">⭐⭐⭐⭐</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>Nano Banana的核心定位</h3>
+                <p><strong>一句话总结：Nano Banana的优势在于它更像是一个"听得懂人话"的专业摄影师兼平面设计师，而不仅仅是一个只会画画的画家。</strong></p>
+
+                <p><strong>三大独特优势：</strong></p>
+
+                <h4>1. 零学习成本</h4>
+                <p>依托Gemini强大的语言模型，不需要学习复杂的Prompt技巧，用日常语言就能描述您的创意需求。</p>
+
+                <h4>2. Google生态深度集成</h4>
+                <p>无缝接入Gemini，在gemini.google.com网页、手机App等各种设备上都能随时使用。开发者还可以通过Google AI Studio调用名为imagen-3.0-capability或类似的接口。</p>
+
+                <h4>3. 大部分功能免费使用</h4>
+                <p>基础功能完全免费，满足大部分日常创作需求。免费版通常会有每日生成数量的限制，订阅Gemini Advanced可获得更快的生成速度、更高的优先级以及更宽松的生成限额。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Scenarios -->
+    <section id="scenarios">
+        <div class="container">
+            <h2>Nano Banana应用场景 - 谁在使用Nano Banana AI技术</h2>
+
+            <div class="animate-fade-in">
+                <p>基于Nano Banana模型"懂文字、擅长写实、能听懂修改指令"的三大特性，它可以被视为你的"零成本、随叫随到的初级设计师 + 摄影师"。以下是几个最具实用价值的场景：</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card animate-fade-in">
+                    <h3>1. 社交媒体与内容运营（小编神器）</h3>
+                    <p>这是目前最火的用法，主要利用其文字渲染能力。</p>
+
+                    <h4>节日/促销海报：</h4>
+                    <p><strong>场景</strong>：需要一张咖啡店的促销图，上面写着"Buy 1 Get 1 Free"</p>
+                    <p><strong>优势</strong>：以前AI写的字是乱码，现在它能直接把字准确地画在黑板、霓虹灯或海报上，产出后几乎不用修图就能发朋友圈或Instagram</p>
+
+                    <h4>文章配图/封面：</h4>
+                    <p><strong>场景</strong>：公众号或博客文章需要一张"在充满科技感的未来城市中办公的人"作为头图</p>
+                    <p><strong>优势</strong>：告别图库（Stock Photos）里千篇一律的收费图片，生成独一无二且没有版权纠纷的素材</p>
+
+                    <h4>玩梗与表情包（Meme）：</h4>
+                    <p><strong>场景</strong>：制作一张搞笑图片，比如"一只猫穿着西装在开会"，并配上文字"Monday Mood"</p>
+                </div>
+
+                <div class="feature-card animate-fade-in">
+                    <h3>2. 办公与商务演示（PPT救星）</h3>
+                    <p>主要利用其高写实度和指令遵循能力。</p>
+
+                    <h4>PPT定制素材：</h4>
+                    <p><strong>场景</strong>：你的PPT主题是"绿色能源"，你需要一张"太阳能板安装在古代中国屋顶上"的图。这种图在图库里根本找不到</p>
+                    <p><strong>优势</strong>：Gemini可以将这种不存在的现实组合画得像真的一样，极大地增强演示的说服力</p>
+
+                    <h4>故事板（Storyboard）绘制：</h4>
+                    <p><strong>场景</strong>：视频编导或广告策划需要向客户展示分镜脚本（例如：第一个镜头是全景，第二个镜头是特写）</p>
+                    <p><strong>优势</strong>：快速生成一系列连贯的场景图，低成本验证创意</p>
+                </div>
+
+                <div class="feature-card animate-fade-in">
+                    <h3>3. 电商与产品展示（省钱摄影棚）</h3>
+                    <p>主要利用其局部重绘（Editing）和多图融合能力。</p>
+
+                    <h4>产品场景化（虚拟摄影）：</h4>
+                    <p><strong>场景</strong>：你有一张白底的香水瓶照片</p>
+                    <p><strong>操作</strong>：上传照片给Gemini，指令："把背景换成铺满鲜花的法式花园，阳光柔和"</p>
+                    <p><strong>优势</strong>：省去了搭建摄影棚和外拍的高昂成本，瞬间让产品图"高大上"</p>
+
+                    <h4>模特换装/换脸（有限制）：</h4>
+                    <p><strong>场景</strong>：改变模特衣服的颜色，或者给模特加上配饰（如墨镜、帽子）</p>
+                    <p><strong>注意</strong>：不涉及真人的生成效果最好，比如给假人模特"穿"上真实的布料质感</p>
+                </div>
+
+                <div class="feature-card animate-fade-in">
+                    <h3>4. 设计与创意辅助（灵感库）</h3>
+                    <p>主要利用其多风格能力。</p>
+
+                    <h4>Logo与品牌草图：</h4>
+                    <p><strong>场景</strong>：创业初期，想设计一个"像火焰一样的汉堡"的Logo</p>
+                    <p><strong>优势</strong>：让它生成几十个不同方案（极简风、插画风、3D风），虽然不能直接用作矢量最终稿，但能给设计师提供极其明确的参考</p>
+
+                    <h4>UI/UX占位图：</h4>
+                    <p><strong>场景</strong>：正在设计一个旅游App的界面，需要几张高质量的风景缩略图来填充界面看效果</p>
+                    <p><strong>优势</strong>：统一风格生成，比网上乱找的图更协调</p>
+                </div>
+
+                <div class="feature-card animate-fade-in">
+                    <h3>5. 个人生活与娱乐</h3>
+                    <p>主要利用其风格化（如3D Toy）能力。</p>
+
+                    <h4>3D公仔头像（就是让它爆火的功能）：</h4>
+                    <p><strong>场景</strong>：把自己的照片描述给AI，生成一个皮克斯风格或软胶玩具风格的3D头像</p>
+                    <p><strong>指令范例</strong>："A cute 3D rendered vinyl toy figure of a boy with glasses and a blue hoodie, studio lighting, solid background"</p>
+
+                    <h4>定制手机/电脑壁纸：</h4>
+                    <p><strong>场景</strong>：想要一张"赛博朋克风格的故宫"或者"印象派风格的我家猫咪"作为壁纸</p>
+
+                    <h4>室内设计预览：</h4>
+                    <p><strong>场景</strong>：拍一张自家客厅的照片，上传并指令："把墙壁刷成淡蓝色，加入一个米色的北欧风沙发"（虽然不够专业精确，但足够看个大概感觉）</p>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>一个典型的工作流案例："一人市场部"</h3>
+                <ul>
+                    <li><strong>产品图</strong>：上传你的产品白底图，让Gemini生成3张不同背景的生活照（海滩、书桌、咖啡馆）</li>
+                    <li><strong>文案配图</strong>：让Gemini生成一张带有"Summer Sale"字样的霓虹灯风格海报</li>
+                    <li><strong>PPT汇报</strong>：用Gemini生成几张展示"用户使用产品后的快乐表情"的图片，放入给老板的周报PPT中</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Reviews -->
+    <section id="reviews">
+        <div class="container">
+            <h2>Nano Banana用户评价 - 真实用户声音反馈</h2>
+
+            <div class="animate-fade-in">
+                <p>关于Nano Banana（现为Gemini图像生成模型）的真实用户评价，Nano Banana在社区中的反馈非常活跃。</p>
+
+                <p>总体来看，大家的共识是：它是一个"偏科"非常严重的学霸。它在某些特定领域（如写实、速度、改图）强得离谱，但在纯艺术创作上还不如Midjourney。</p>
+
+                <p>以下是基于Reddit、X (Twitter)和开发者社区的真实评价总结（去除了官方营销话术）：</p>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>👍 最受好评的优点（用户真的在夸什么）</h3>
+
+                <div class="review-card">
+                    <h4>📝 "文字生成能力目前最强"</h4>
+                    <p><strong>真实反馈</strong>：这是用户最惊喜的点。以前用AI画海报，文字经常是乱码。Nano Banana能精准地把单词拼对</p>
+                    <p><strong>场景</strong>：做表情包（Meme）、简单的电商海报、Logo草图</p>
+                    <p><strong>用户评价</strong>："终于不用去PS里重新打字了"</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>📸 "不像AI的真人感"</h4>
+                    <p><strong>真实反馈</strong>：很多人拿它和Midjourney对比，认为Midjourney的图太"完美"太像画了，而Nano Banana生成的照片有一种"手机直出的粗糙感"，皮肤纹理、毛孔、不完美的光线，反而让它看起来极度真实</p>
+                    <p><strong>金句</strong>："它画的自拍看起来像是我朋友圈里会出现的照片"</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>💬 "修改指令听得懂人话"</h4>
+                    <p><strong>真实反馈</strong>：它的语言理解能力继承了Gemini的优势。用户不需要学复杂的Prompt咒语</p>
+                    <p><strong>例子</strong>："把桌上的红苹果换成绿色的，其他别动"——它真的只改苹果，不改桌子。这一点在工作流中非常受好评</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>⚡ "速度极快"</h4>
+                    <p><strong>真实反馈</strong>：相比Midjourney慢悠悠的生成，Gemini的出图速度通常在几秒内，这种"即时感"让很多尝鲜用户觉得体验很好</p>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>👎 被疯狂吐槽的缺点（由于是真实评价，这部分很重要）</h3>
+
+                <div class="review-card">
+                    <h4>👻 "有时候会'鬼打墙'"</h4>
+                    <p><strong>真实反馈</strong>：很多用户抱怨，有时候你让它修改图片（比如"把背景变暗"），它会嘴上答应，但生成的图片和原图一模一样，或者改了奇怪的地方。这种"假装修改"的Bug时有发生</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>🎨 "审美上限不如Midjourney"</h4>
+                    <p><strong>真实反馈</strong>：如果你是想画一张唯美、梦幻、艺术感极强的壁纸或插画，老玩家依然首推Midjourney。用户评价Nano Banana的图有时候"太老实了"，缺乏那种一眼惊艳的艺术滤镜和构图张力</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>🛡️ "过度的安全审查（这也是Google的老毛病）"</h4>
+                    <p><strong>真实反馈</strong>：这是吐槽最多的点。如果你想画稍微带点"擦边"、暴力或者涉及知名版权人物（如马里奥、皮卡丘）的图，它拒绝率非常高，甚至有时候会误杀正常的提示词</p>
+                </div>
+
+                <div class="review-card">
+                    <h4>🤚 "手部和细节依然会翻车"</h4>
+                    <p><strong>真实反馈</strong>：虽然有进步，但依然有用户晒出"六指琴魔"或者肢体扭曲的图片，特别是在画面人物较多的时候，它的稳定性会下降</p>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>📝 真实玩家的总结建议</h3>
+
+                <h4>什么时候用它（Nano Banana/Gemini）？</h4>
+                <ul>
+                    <li>你需要P图（比如给照片换背景）</li>
+                    <li>你需要生成带文字的图片（招牌、T恤图案）</li>
+                    <li>你需要一张看起来像真实拍摄的新闻图或生活照</li>
+                    <li>你不想花钱买Midjourney，只想快速免费（或在套餐内）用一下</li>
+                </ul>
+
+                <h4>什么时候别用它？</h4>
+                <ul>
+                    <li>你需要极具艺术感、风格化的设计图（去找Midjourney）</li>
+                    <li>你需要精准控制每一个像素（去找Stable Diffusion）</li>
+                    <li>你需要生成受版权保护的角色或大尺度内容（它会直接拒绝你）</li>
+                </ul>
+
+                <p><strong>一句话评价：它是目前最好用的"AI美工助理"，但还不是最好的"AI艺术家"。</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usage Guide -->
+    <section id="guide">
+        <div class="container">
+            <h2>Nano Banana使用指南 - 三步快速上手</h2>
+
+            <div class="animate-fade-in">
+                <h3>🚀 如何使用 Nano Banana 在 Gemini 中生成图片？</h3>
+                <p>在 Gemini 中使用"Nano Banana"模型（现在是其正式的图像生成功能）非常简单，因为 Google 已经将其无缝集成到了对话体验中。您不需要专门去找"Nano Banana"这个名字，直接使用 Gemini 的标准界面即可。</p>
+
+                <p><strong>核心方法：直接在对话框中描述您的需求</strong><br>
+                只需像平常与 Gemini 聊天一样，在输入框中输入您想要生成的图像描述（提示词/Prompt），Gemini 就会自动调用其强大的图像模型为您创建图片。</p>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>📖 具体使用步骤</h3>
+
+                <h4>第一步：打开 Gemini</h4>
+                <p>访问 <a href="https://gemini.google.com" style="color: var(--accent-yellow);">gemini.google.com</a> 或打开您的 Gemini 手机应用。</p>
+
+                <h4>第二步：输入提示词</h4>
+                <p>在聊天输入框中，清晰、详细地描述您想要生成的图像。</p>
+
+                <h4>第三步：发送请求</h4>
+                <p>按下回车键或发送按钮。</p>
+
+                <h4>第四步：等待生成</h4>
+                <p>Gemini 会在几秒到十几秒内为您生成 1 到 4 张图片供您选择。</p>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>💡 如何写出更好的提示词（Prompt）</h3>
+                <p>为了充分发挥"Nano Banana"模型的能力，您的提示词越具体，效果通常越好。</p>
+
+                <h4>1. 结构化您的描述</h4>
+                <p>一个好的提示词通常包含这几个要素：</p>
+                <ul>
+                    <li><strong>主体（Subject）</strong>：您想画什么？（例如：一只猫、一座建筑、一个宇航员）</li>
+                    <li><strong>风格（Style）</strong>：图片看起来应该是什么样的？（例如：照片、油画、3D渲染、卡通、赛博朋克风格）</li>
+                    <li><strong>环境/背景（Environment）</strong>：主体在哪里？（例如：在森林里、在火星上、在一个繁忙的咖啡馆）</li>
+                    <li><strong>光线与氛围（Lighting & Mood）</strong>：光线如何，给人什么感觉？（例如：柔和的晨光、戏剧性的日落、电影感、神秘的）</li>
+                    <li><strong>细节与构图（Details & Composition）</strong>：补充特定元素或镜头视角。（例如：特写镜头、广角、穿着红色的外套、戴着墨镜）</li>
+                </ul>
+
+                <h4>2. 提示词范例</h4>
+                <ul>
+                    <li><strong>基础版</strong>："生成一张在森林里的一只猫的图片"</li>
+                    <li><strong>进阶版（利用模型优势）</strong>："一张国家地理风格的照片，一只姜黄色的虎斑猫坐在布满苔藓的古老树桩上，背景是被晨雾环绕的茂密森林，光线是金色的阳光穿过树冠，特写镜头"</li>
+                    <li><strong>创意版（3D公仔风格）</strong>："一个3D玩具公仔风格的图片，主角是一个穿着宇航服的小男孩，手里拿着一个冰淇淋，站在一个微缩的火星表面模型上，色彩鲜艳，塑料质感"</li>
+                </ul>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>✏️ 如何编辑生成的图片</h3>
+                <p>Gemini 的图像功能不仅限于生成，还可以编辑。如果您对生成的图片不完全满意，可以直接提出修改要求。</p>
+
+                <p><strong>在 Gemini 生成图片后，在对话框中继续输入修改指令：</strong></p>
+                <ul>
+                    <li>"把背景换成海滩"</li>
+                    <li>"给猫加上一顶小帽子"</li>
+                    <li>"把这张图片变成夜晚的场景"</li>
+                    <li>"让灯光更暖一点"</li>
+                </ul>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>🔧 高级技巧与注意事项</h3>
+
+                <h4>图像比例控制</h4>
+                <ul>
+                    <li>默认是正方形（1:1），但您可以指定比例</li>
+                    <li>提示词示例："生成一张宽屏的（16:9）..." 或 "竖屏手机壁纸（9:16）..."</li>
+                </ul>
+
+                <h4>中文 vs 英文提示词</h4>
+                <ul>
+                    <li>可以处理中文提示词，得益于 Gemini 的多语言能力，中文理解非常好</li>
+                    <li>但根据经验，使用英文提示词往往能获得更精准的细节控制，尤其是在描述复杂的艺术风格时</li>
+                </ul>
+
+                <h4>保持角色一致性</h4>
+                <ul>
+                    <li>目前还没有像 Midjourney 那样完善的"角色一致性（Character Reference）"功能</li>
+                    <li>技巧：在同一个对话窗口中，先生成一张图，然后说"保持这个角色的发型和脸型，让她去海边"。这利用了它的上下文记忆，但效果不能保证 100% 一致</li>
+                </ul>
+
+                <p><strong>总结：您无需任何特殊设置，只需在 Gemini 的对话框中用清晰、丰富的自然语言描述您的想象，剩下的工作就可以交给强大的 AI 模型来完成了。</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <h2>Nano Banana FAQ - 常见问题答疑解惑</h2>
+
+            <div class="animate-fade-in">
+                <p>整理了关于 Nano Banana (Gemini 图像生成模型) 最常被问到的问题，涵盖了从使用限制到版权归属的各个方面。这些Nano Banana常见问题能帮你避开常见的坑。</p>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>1. 基础使用与费用</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 使用它是免费的吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 大部分情况下是免费的。您可以在 Google Gemini 的免费版网页或 App 中直接使用。</p>
+                        <p><strong>注</strong>：免费版通常会有每日生成数量的限制。如果您订阅了 Gemini Advanced，通常会获得更快的生成速度、更高的优先级以及更宽松的生成限额。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 为什么我生成的图片是方形的？可以改比例吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 默认是正方形（1:1）。但您可以指定比例。</p>
+                        <p>提示词示例："生成一张宽屏的（16:9）..." 或 "竖屏手机壁纸（9:16）..."。它支持多种长宽比。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>2. 内容限制与拒绝（最常见的问题）</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 为什么我让它画"泰勒·斯威夫特"或"特朗普"，它拒绝了？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> Google 的安全策略非常严格（甚至可以说是保守）。它禁止生成特定的现实知名人物（Celebrities/Public Figures），以防止 Deepfake（深度伪造）和假新闻。</p>
+                        <p><strong>解决办法</strong>：不要用具体人名，改用描述性语言。例如，不要说"画泰勒·斯威夫特"，而说"画一位金发碧眼、拿着吉他唱歌的流行女歌手"。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 我想画皮卡丘/米老鼠，为什么它有时候不画？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 出于版权保护。虽然有时候能画出来，但如果提示词过于直接涉及受版权保护的IP，模型可能会触发拒绝机制。建议使用"类似风格"或"受...启发"的描述，而不是直接要求复制角色。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 它可以生成"涩涩"或暴力的图吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 绝对不行。Google 的安全过滤器（Safety Filter）是业内最严的之一。任何涉及色情、过度血腥、仇恨言论的内容都会被直接拦截，多次尝试可能会导致账号被限制。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>3. 版权与商用</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 我生成的图片版权归谁？可以商用吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 根据 Google 的条款，您可以将生成的图片用于商业用途（例如放在广告、PPT 或视频中）。</p>
+                        <p><strong>法律灰色地带</strong>：目前美国和其他地区的法律倾向于认为AI生成的图片没有版权（因为不是人类创作的）。这意味着虽然你能用，但别人盗你的图，你很难去维权。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 图片里有水印吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 肉眼看不见，但技术上存在。Google 使用了一种名为 SynthID 的技术，在像素层面嵌入了不可见的水印。这意味着 Google 或专门的检测工具可以识别出这张图是由 AI 生成的。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>4. 能力与技巧</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 它可以处理中文提示词吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 可以。得益于 Gemini 的多语言能力，它的中文理解非常好。但根据经验，使用英文提示词（Prompt）往往能获得更精准的细节控制，尤其是在描述复杂的艺术风格时。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 为什么它生成的文字有时候还是拼错？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 虽然它是目前"识字率"最高的模型之一，但并不是 100% 完美。处理短语（如 "Happy Birthday"）通常没问题，但如果是长句或复杂的排版，依然可能出错。建议生成后仔细检查拼写。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="animate-fade-in">
+                <h3>5. 故障排除</h3>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 它说"我无法生成图片"，但我的提示词很正常，为什么？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 这是一个已知的"误杀"问题。</p>
+                        <p><strong>原因</strong>：你的提示词中可能包含了一些触发敏感词库的词（有时候甚至像"shoot"（拍摄/射击）这种双关词都会触发）。</p>
+                        <p><strong>解决</strong>：尝试换一种说法，或者简化提示词。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 生成的图片太模糊怎么办？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> Gemini 目前不提供"放大（Upscale）"按钮。生成的图片分辨率通常是固定的（如 1024x1024）。如果需要更高清的图，建议下载后使用第三方的 AI 放大工具。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 支持哪些图像格式？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 支持JPG、PNG等常见格式，生成的图像默认为1024x1024像素。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q: 能批量处理图片吗？</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>A:</strong> 目前一次只能处理一张图片，但您可以通过多轮对话连续编辑同一张图片。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta">
+        <div class="container animate-fade-in">
+            <h2>立即体验Nano Banana - 开启您的AI创作之旅</h2>
+
+            <h3>🎯 免费开始使用Nano Banana</h3>
+            <a href="https://gemini.google.com" class="btn btn-primary" style="margin: 1rem;">立即免费体验 Nano Banana</a>
+            <p style="margin-top: 1rem;">无需信用卡 · 即刻开始体验Nano Banana · 随时取消</p>
+
+            <h3 style="margin-top: 3rem;">🏆 为什么选择我们？</h3>
+            <div class="features-grid" style="margin-top: 2rem;">
+                <div class="feature-card">
+                    <h4>Google技术背书</h4>
+                    <p>世界顶尖科技公司的技术支持</p>
+                </div>
+                <div class="feature-card">
+                    <h4>百万用户信赖</h4>
+                    <p>全球创作者的选择</p>
+                </div>
+                <div class="feature-card">
+                    <h4>持续更新迭代</h4>
+                    <p>每月都有新功能上线</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#">使用条款</a></li>
+                        <li><a href="#">隐私政策</a></li>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">API文档</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <ul>
+                        <li><a href="#">官方微博</a></li>
+                        <li><a href="#">微信公众号</a></li>
+                        <li><a href="#">YouTube教程</a></li>
+                        <li><a href="#">用户社区</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>订阅更新</h4>
+                    <p>获取最新功能通知和独家创作技巧</p>
+                    <form style="margin-top: 1rem;">
+                        <input type="email" placeholder="输入您的邮箱" style="padding: 0.5rem; background: var(--secondary-black); border: 1px solid var(--border-color); color: var(--text-primary); border-radius: 5px; width: 100%;">
+                        <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">订阅</button>
+                    </form>
+                </div>
+            </div>
+
+            <div style="text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); color: var(--text-muted);">
+                <p>&copy; 2025 Google LLC. Nano Banana 是 Google Gemini 系列产品的图像生成技术标识。</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">↑</div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            const toggle = item.querySelector('.faq-toggle');
+
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-toggle').textContent = '▼';
+                    }
+                });
+
+                // Toggle current item
+                if (!isActive) {
+                    item.classList.add('active');
+                    toggle.textContent = '▲';
+                } else {
+                    item.classList.remove('active');
+                    toggle.textContent = '▼';
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animate-fade-in elements
+        document.querySelectorAll('.animate-fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(10, 10, 10, 0.98)';
+                navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.5)';
+            } else {
+                navbar.style.background = 'rgba(10, 10, 10, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Add subtle parallax effect to hero section
+        const hero = document.querySelector('.hero');
+
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = scrolled * 0.5;
+
+            if (hero) {
+                hero.style.transform = `translateY(${parallax}px)`;
+            }
+        });
+
+        // Form submission handler
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            if (email) {
+                alert('感谢您的订阅！我们会将最新资讯发送到：' + email);
+                e.target.reset();
+            }
+        });
+    </script>
+</body>
+</html>
